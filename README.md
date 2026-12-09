@@ -23,7 +23,7 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| 🏢 **Internship-Project--Microsoft-BusinessCentralp**<br>[Frontend](https://github.com/Sxlvo/Tirocinio-Frontend) · [Backend](https://github.com/Sxlvo/Tirocinio-Backend) | Sales management app integrated with Dynamics 365 Business Central | `Angular` `TypeScript` `AL` `MSAL` |
+| 🏢 **Internship-Project-Microsoft-BusinessCentral**<br>[Frontend](https://github.com/Sxlvo/Tirocinio-Frontend) · [Backend](https://github.com/Sxlvo/Tirocinio-Backend) | Sales management app integrated with Dynamics 365 Business Central | `Angular` `TypeScript` `AL` `MSAL` |
 | 🥗 **[MangIA](https://github.com/Sxlvo/MangIA_Gruppo_09)** | Nutrition and wellness mobile prototype with simulated AI | `Flutter` `Dart` `Riverpod` |
 | 🤖 **[TARS](https://github.com/Sxlvo/tars)** | Maintenance of an AI-powered VS Code extension | `JavaScript` `LangChain` `LangGraph` |
 | 🔎 **[Foundly](https://github.com/Sxlvo/Foundly)** | Web application for the Software Engineering course | `Java` `Jakarta EE` |
